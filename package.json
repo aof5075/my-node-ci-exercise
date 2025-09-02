@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "src/index.js",
+  "type": "module",
   "scripts": {
     "test": "mocha test"
   },
@@ -22,6 +23,6 @@
     "mocha": "^11.7.1",
     "eslint": "^9.0.0",
     "@eslint/js": "^9.0.0",
-    "global": "^15.0.0"
+    "globals": "^15.0.0"
   }
 }
